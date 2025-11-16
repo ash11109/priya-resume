@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+   
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body{
+            scroll-behavior: smooth;
+        }
+        
+        nav{
+            width: 100%;
+            height: 60px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: rgb(1, 15, 4);
+            gap: 30px;
+            position: sticky;
+            top: 0;
+            font-size: 14px; 
+        }
+       
+        .head{
+            color: white;
+        }
+        section{
+            height: 100vh;
+            width: 100vw;
+        }
+        .pf{
+            color: white;
+            margin-left: 0px;
+            font-size: 30px;
+            
+        }
+        
+        
+         .first{
+            background-color:  rgb(1, 21, 6);
+            display: flex;
+            text-decoration: white;
+        }
+        .firstpage{
+            color: white;
+            margin-top: 150px;
+            margin-left: 150px;
+            font-size: 40px;
+        }
+        .priya{
+            text-decoration: bold;
+            color: rgb(247, 203, 6);
+            font-size: 60px;
+        }
+        .pic{
+            height:600px;
+            width: 500px;
+            margin-top: 80px;
+            margin-left: 80px; 
+        }
+        .para{
+            font-size: 20px;
+        }
+
+        .second{
+            background-color: rgb(146, 196, 162);
+        }
+        .about-page{
+            height: 100vh;
+            width: 100vw;
+            display: flex;
+        }
+        .photo{
+            height: 230px;
+            width: 230px;
+            margin-left: 40px;
+            margin-top: 18px;
+            border-radius: 50%;
+            overflow: hidden;
+            
+        }
+        .side-box{
+            height: 530px;
+            width: 320px;
+            margin-left:60px ;
+            margin-top: 30px;
+            border-radius: 30px;
+            display: flex;
+            background-color: rgb(1, 21, 6) ;
+            border: 5px solid white;
+        }
+        .about-info{
+            font-size: 18px;
+            margin-top: 35px;
+            margin-left:22px;
+            color:white;
+            animation: 3s abc;
+        }
+         @keyframes abc {
+            from {
+                translate: 0 110vh;
+                scale: 200% 1;
+            }
+
+            to {
+                translate: 0 0;
+                scale: 100% 1;
+            }
+        }
+        .intro-box{
+            height: 600px;
+            width:1000px;
+            margin-top :30px;
+            margin-left: 40px             ;
+        }
+        .intro-heading{
+            font-size: 30px;
+            margin-left: 20px;
+        }
+
+        .introduction{
+            margin-left: 20px;
+        }
+        .intro{
+            font-size: 30px;
+            margin-left: 20px;
+        
+        }
+       
+       
+        
+        .third{
+            background-color:  rgb(146, 196, 162);
+
+        }
+        
+        h1{
+            color: rgb(0, 0, 0);
+            margin-left: 570px;
+        }
+        
+        .box {
+            height: 50px;
+            width: 450px;
+            border-radius: 10px;
+            box-shadow: 0 0 20px black;
+            margin: 40px;
+            margin-top: 50px;
+            margin-left: 520px;
+            background-color: white;
+            font-size: 28px;
+            text-align: center;
+            
+            
+        }
+
+        .fourth{
+          background-color:  rgb(146, 196, 162)  ;  
+        }
+
+        h2{
+            text-align: center;
+            font-size: 50px;
+            padding-top: 50px;
+        }
+
+
+        .fifth{
+           background-color:  rgb(146, 196, 162)  ; 
+        }
+        
+        .page{
+            padding-top: 100px;
+        }
+        .cnt-box{
+            height: 400px;
+            width: 800px;
+            border-radius: 20px;
+            border: 5px solid rgb(4, 4, 4);
+            margin: auto;
+            padding-top: 10px;
+        }
+        .me{
+            font-size: 50px;
+            margin-left: 250px;
+        }
+
+        .cnt-me{
+            background-color: white;
+            height: 40px;
+            width: 400px;
+            box-shadow: 0 0 20px black;
+            margin:auto;
+            font-size: 25px;
+            text-align: center;
+            text-decoration: bold;
+        }
+
+        h3{
+            margin-left: 180px;
+            color: rgb(11, 11, 11);
+            font-size: 30px;
+        }
+        .last{
+            height: 210px;
+            width: 100%;
+            margin-top: 20px;
+            background-color:rgb(1, 21, 6) ;
+            color: rgb(253, 253, 251);
+            font-size: 20px;
+            text-align: center;
+            
+        }
+        </style>
+
+</head>
+<body>
+    
+    
+    <nav>
+        <b class="pf">Portfolio</b>
+       
+        <a href="#home"  class="head">Home</a>
+        <a href="#about" class="head"> About</a>
+        <a href="#skills" class="head">Skills  </a>
+        <a href="#projects" class="head"> My Projects</a>
+        <a href="#contact" class="head"> <b>Contact Me</b></a>
+    </nav>
+   
+    
+   <section class="first" id="home">
+    
+     <img src="priya ai-removebg-preview (1).jpg"  class="pic">
+
+     <p class="firstpage">
+        Hi! Its Me
+         <br>
+        <b class="priya"><i>PRIYA KUMARI</i></b>
+         <br>
+        Web Designer
+        <br>
+         <i class="para"> To work with an organisation where can learn new skills and increase my abilities for the </i>
+         <br>
+         <i class="para"> organisation goals as well as myself.  </i>
+         <br>
+         <a href="" class="btn btn-warning "><i class="bi bi-twitter"></i></a>
+         <a href="" class="btn btn-warning "><i class="bi bi-linkedin"></i></a>
+         <a href="" class="btn btn-warning "><i class="bi bi-youtube"></i></a>
+         <a href="#contact" class="btn btn-outline-warning "><i class="bi bi-person-lines-fill"></i>Contact Me</a>
+     </p>
+     </section>
+
+
+     <section class="second" id="about">
+        <h2><u>About Me</u></h2>
+      <hr>
+      <div class="about-page">
+      <div class="side-box">
+      <div class="img">
+        <img src="Priya Pic.jpeg" class="photo" alt="photo">
+        <p class="about-info">
+
+            <b>Name:</b>  Priya Kumari
+            <br>
+
+            <b>Date of Birth:</b>  December 02,2006
+            <br>
+            
+            <b>Job Role:</b> Frontend Developer
+            <br>
+            
+            <b>Experience:</b> Fresher
+            <br>
+            
+            <b>Address:</b> Lalpur,Ranchi
+        </p>
+      </div>
+      </div>
+      <div class="intro-box">
+        <u class="intro-heading"><i><b>My Intro</b></i></u>
+        <p class="introduction">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Vitae, reiciendis voluptatum pariatur autem quia eos velit magni laboriosam officia inventore ab doloribus cupiditate? Optio minus tempora sunt laudantium facere nemo eius aliquam pariatur porro. Odio accusamus in, quod ratione neque molestias, possimus facilis earum labore ea nemo, ut et iure. Ducimus ipsam suscipit quia adipisci asperiores repudiandae nisi alias odit? Ratione, quasi qui eos nesciunt corporis officia illo, explicabo optio animi incidunt aspernatur molestiae modi alias aut, nostrum sit asperiores nam odit perferendis vero nulla? Ex maxime doloribus quibusdam iste nihil tempora architecto a debitis excepturi illum, fuga, laudantium aspernatur!
+        </p>
+        <br>
+        <div class="intro">
+            <b>Profile:</b>  
+            <br>
+            <b>Qualification:</b> 
+            <br>
+            <b>Language:</b> 
+            <br>
+            <b>Others Skills:</b>
+            <br>
+            <b>Interest:</b>  
+            <br> 
+            <b>Hobbies:</b>
+        </div>
+      </div>
+      </div>
+     </section>
+
+   <section class="third" id="skills">
+    <br>
+    <br>
+    <br>
+    <br>
+    <h1><u>TECHNICAL SKILLS :</u></h1>
+
+    <div class="box">ADCA+ AND TALLY</div>
+
+    <div class="box"> HTML AND CSS </div>
+
+    <div class="box">JAVA SCRIPT</div>
+
+    <div class="box">PHP</div>
+
+    <div class="box">DATABASE: MySQL</div>
+   </section>
+
+
+    <section class="fourth" id="projects">
+      <h2><u>My Projects....</u></h2>
+      <hr>
+    </section> 
+
+    <section class="fifth" id="contact">
+        <div class="page">
+        <div class="cnt-box">
+            <h1 class="me"><u>Contact Me...</u></h1>
+            <hr>
+             <h3><u>Name</u></h3>
+                <div class="cnt-me"><i class="bi bi-person">Priya Kumari</i></div>
+             <h3><u>Email</u></h3>
+                <div class="cnt-me"><i class="bi bi-envelope-heart"> kumarip81595@gmail.com </i></div>
+             <h3><u>Mobile</u></h3>
+                <div class="cnt-me"><i class="bi bi-telephone-forward-fill"> +91-7979092973</i></div>
+        </div>
+        </div>
+        <div class="last">
+            NICE TO MEET YOU!
+
+        </div>
+    </section> 
+</body>
+</html>
+                    
+
